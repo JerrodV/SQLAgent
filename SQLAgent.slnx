@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OlamaBridge/OlamaBridge.csproj" />
+  <Project Path="SQLAgent/SQLAgent.csproj" />
+</Solution>
